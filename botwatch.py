@@ -14,7 +14,7 @@ HEARTBEAT_FILE = "~/Documents/trading_engine/heartbeat.txt"
 HEARTBEAT_MAX_AGE = 1800
 LOG_FILE = "~/Documents/trading_engine/logs/engine_stdout.log"
 LOG_MAX_AGE = 1800
-NTFY_TOPIC = "sarahstrading2026"
+NTFY_TOPIC = "your-topic-here"
 POLL_SECONDS = 60
 COOLDOWN = 1800
 # ===========================================================
